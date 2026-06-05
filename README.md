@@ -1,5 +1,7 @@
 # 🎶 Music Performance Analytics: Unveiling the Path to Mastery
 
+https://paramanyu2010.github.io/music_skill_analysis/
+
 This repository presents a data-driven exploration into the factors influencing musical skill development. By analyzing a comprehensive dataset on music performance, this project aims to uncover the relationships between dedicated practice, theoretical learning, and overall performance quality. The insights derived are visualized through a series of interactive plots, providing a clear understanding of the journey towards musical mastery.
 
 ## 📊 Project Overview
