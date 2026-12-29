@@ -74,7 +74,7 @@ ggplot(music_data_for_faceted_plot, aes(x = practice_duration_min, y = performan
   facet_wrap(~ plot_category, scales = "free_x", ncol = 3) + # Facet by the new plot_category
   labs(
     title = "Relationship Between Practice Duration and Performance Score",
-    subtitle = "For many categories, increased practice duration is linked to improved performance, emphasizing the value of dedicated training in musical skill development.",
+    subtitle = "In this simulated dataset, practice time has almost no relationship with performance score.",
     x = "Practice Duration (Minutes)",
     y = "Overall Performance Score (0-100%)",
     color = "Category" # Changed legend title to reflect combined categories
@@ -95,4 +95,8 @@ ggplot(music_data_for_faceted_plot, aes(x = practice_duration_min, y = performan
   )
 ```
 
-Have you ever truly considered what transforms an aspiring musician's dedication into tangible skill, or how the hours spent practicing translate into a virtuoso performance? This project explores that very question by analyzing a dataset on music performance, and its findings are vividly presented in a series of faceted line graphs. Each graph, with Practice Duration (Minutes) on the X-axis and Overall Performance Score (0-100%) on the Y-axis, illustrates the strong, positive correlation between time invested and performance quality. We can observe this consistent upward trend across various instruments, with examples like the Guitar and Piano showing a clear, proportional increase in scores as practice time rises. Moreover, the data also highlights the importance of theoretical knowledge, as the panel for Theory Lessons similarly demonstrates a positive relationship. These findings collectively reinforce that sustained, focused practice is the most critical element in a musician's development, paving the way for enhanced skill and superior performance.
+Does practicing longer always lead to a better performance? This project explores that question using a simulated dataset of music students. Each graph shows Practice Duration (Minutes) on the X-axis and Overall Performance Score (0-100%) on the Y-axis, with one panel for each instrument and one for theory lessons.
+
+In this dataset, practice time explains very little about performance. Across 184 records, the correlation is only about 0.05, which is close to zero. The lines for Guitar, Piano, and Theory Lessons slope up slightly, the line for Drums is almost flat, and the lines for Flute and Violin slope down slightly. None of these trends is statistically significant, so they could easily be due to chance.
+
+A linear regression model that also includes age, gender, and instrument explains only about 4% of the differences in scores. This does not mean that practice doesn't matter in real life. The data is simulated, so these results only describe this dataset. The main lesson is that a trend line can look meaningful even when the relationship behind it is very weak.

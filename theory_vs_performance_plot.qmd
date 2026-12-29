@@ -130,7 +130,7 @@ fig <- ggplotly(p, tooltip = "text") %>%
         y = 1.07, # Position below the main title (adjust as needed)
         xref = "paper",
         yref = "paper",
-        text = "Despite individual variations, theory appears to boost musical skill.", # Short takeaway phrase
+        text = "The upward trend is weak and could be due to chance.", # Short takeaway phrase
         showarrow = FALSE,
         font = list(size = 13), # Font size for subtitle
         align = "left", # Align text to the left
@@ -153,4 +153,4 @@ fig # Display the plotly object
 
 <br>
 
-This plot shows how time spent on music theory lessons relates to a musician's performance score. The horizontal axis represents the minutes spent on theory, and the vertical axis displays the performance score, from 0 to 100%. Each dot on the plot is an individual musician's data, with different colors for Beginner, Intermediate, and Advanced learning levels. While the dots are spread out, which highlights that everyone learns a bit differently and progresses at their own pace, there's a clear upward trend. This trend line suggests that generally, more time put into theory lessons leads to slightly better performance scores. So, even with individual variations, understanding music theory seems to give a small but consistent boost to overall musical skill.
+This plot shows how time spent on music theory lessons relates to a musician's performance score. The horizontal axis represents the minutes spent on theory, and the vertical axis displays the performance score, from 0 to 100%. Each dot on the plot is an individual musician's data, with different colors for Beginner, Intermediate, and Advanced learning levels. The trend line slopes up slightly, but the dots are very spread out around it. The correlation is only about 0.11 across 90 records and is not statistically significant (p = 0.31), so this data does not show that more time in theory lessons leads to better scores. The dataset is also simulated, so this result only describes this dataset.
